@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact Reports - Sankat Saathi Seva Foundation</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+            <style>
+  .hero-overlay {
+    height: 100vh; /* full viewport height */
+
+    background-size: cover;
+    display: flex;
+    /* align-items: center;     */
+    justify-content: center;  /* horizontal centering */
+    text-align: center;
+    color: #fff; /* white text */
+    font-family: 'Poppins', sans-serif; /* attractive, clean font */
+    padding-top: 100px; /* same as above */
+  }
+  .hero-overlay h1 {
+    font-weight: 900; /* extra bold */
+    font-size: 4rem;  /* larger */
+  }
+  .hero-overlay p.lead {
+    font-weight: 600;
+
+    font-size: 20px;
+
+    max-width: 600px;
+    margin: 0 auto;
+  }
+</style>
+
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+         <a class="navbar-brand" href="index.html">
+    <img src="sankatsaathi.png" alt="Sankat Saathi" class="me-2" style="width:50px; height:auto;">
+    <span class="fw-bold text-sankat" style="color: #e62d26; margin-top: 5px; display: inline-block;">Sankat Saathi</span>
+</a>
+
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-5 me-auto">
+           <li class="nav-item ">
+                            <a class="nav-link " href="about.html">About Us</a>
+                    </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="get-involved.html">Get Involved</a>
+                    </li>
+                 
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="how-tohelp.html">How To Help</a>
+                    </li> -->
+                
+                          <li class="nav-item">
+                        <a class="nav-link active" href="impact-reports.html">Impact Reports</a>
+                        <ul class="dropdown">
+                            <li><a href="ambulance-seva.html">Ambulance Seva</a></li>
+                            <li><a href="food-distribution.html">Food Distribution</a></li>
+                            <li><a href="child-education.html">Child Education</a></li>
+                        </ul>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="news-stories.php">News & Stories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blogs.php">Blogs</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <a href="donate.html" class="btn  me-2 " style="background-color: #e62d26; color:white;">Donate Now</a>
+                    <a href="admin.html" class="btn  admin-btn">Admin</a>
+                    <style>.admin-btn {border: 1px solid black;color: black;transition: all 0.3s ease;}.admin-btn:hover {background-color: rgb(85, 84, 84);color: white;}</style>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <section class="hero-section" style="
+
+    height: 50vh;
+
+    background-image: url('banner.jpg');
+    background-size: cover;
+    background-position: center;">
+<div class="hero-overlay">
+  <div class="container">
+    <div class="row justify-content-center">
+
+      <div class="col-lg-8 mt-3">
+        <h2>Impact Reports</h2>
+
+        <p class="lead">Transparency and accountability through comprehensive reporting on our progress, achievements, and impact on children's lives.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+    <!-- Key Impact Metrics -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5" style="margin-top: 80px;">
+                <h2 class="fw-bold">Our Impact at a Glance</h2>
+                <p class="lead">Current statistics showing our reach and effectiveness</p>
+            </div>
+            
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-utensils fa-3x text-danger mb-3"></i>
+                            <h3 class="stat-number fw-bold text-danger" data-target="4000000000">0</h3>
+                            <h6 class="fw-bold">Meals Served</h6>
+                            <p class="text-muted small">Since inception, providing nutritious meals to children across India</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-child fa-3x text-danger mb-3"></i>
+                            <h3 class="stat-number fw-bold text-danger" data-target="2250000">0</h3>
+                            <h6 class="fw-bold">Children Benefitted</h6>
+                            <p class="text-muted small">Currently receiving daily nutritious meals through our programs</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-school fa-3x text-danger mb-3"></i>
+                            <h3 class="stat-number fw-bold text-danger" data-target="23111">0</h3>
+                            <h6 class="fw-bold">Schools Reached</h6>
+                            <p class="text-muted small">Educational institutions across multiple states benefiting from our programs</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-map-marker-alt fa-3x text-danger mb-3"></i>
+                            <h3 class="stat-number fw-bold text-danger" data-target="78">0</h3>
+                            <h6 class="fw-bold">Kitchen Locations</h6>
+                            <p class="text-muted small">Centralized kitchens ensuring quality and scale across India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Impact Categories -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5" style="margin-top: 40px;">
+                <h2 class="fw-bold">Multi-Dimensional Impact</h2>
+                <p class="lead">Our work creates positive change across multiple areas of child development</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-chart-line fa-2x"></i>
+                                </div>
+                                <h5 class="fw-bold mb-0">Educational Outcomes</h5>
+                            </div>
+                            <div class="impact-metrics">
+                                <div class="row">
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">97%</h4>
+                                        <small class="text-muted">Attendance Improvement</small>
+                                    </div>
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">23%</h4>
+                                        <small class="text-muted">Learning Performance</small>
+                                    </div>
+                                </div>
+                                <div class="row mt-2">
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">15%</h4>
+                                        <small class="text-muted">Enrollment Increase</small>
+                                    </div>
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">89%</h4>
+                                        <small class="text-muted">Retention Rate</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-heartbeat fa-2x"></i>
+                                </div>
+                                <h5 class="fw-bold mb-0">Nutritional Impact</h5>
+                            </div>
+                            <div class="impact-metrics">
+                                <div class="row">
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">85%</h4>
+                                        <small class="text-muted">Nutritional Goals Met</small>
+                                    </div>
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">78%</h4>
+                                        <small class="text-muted">Reduced Malnutrition</small>
+                                    </div>
+                                </div>
+                                <div class="row mt-2">
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">92%</h4>
+                                        <small class="text-muted">Health Improvement</small>
+                                    </div>
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">67%</h4>
+                                        <small class="text-muted">Weight Gain</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-info text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 60px; height: 60px;">
+                                    <i class="fas fa-users fa-2x"></i>
+                                </div>
+                                <h5 class="fw-bold mb-0">Social Impact</h5>
+                            </div>
+                            <div class="impact-metrics">
+                                <div class="row">
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">94%</h4>
+                                        <small class="text-muted">Community Satisfaction</small>
+                                    </div>
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">156K</h4>
+                                        <small class="text-muted">Jobs Created</small>
+                                    </div>
+                                </div>
+                                <div class="row mt-2">
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">82%</h4>
+                                        <small class="text-muted">Parent Engagement</small>
+                                    </div>
+                                    <div class="col-6 text-center">
+                                        <h4 class="fw-bold text-success">76%</h4>
+                                        <small class="text-muted">Girl Child Enrollment</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Transparency -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5" style="margin-top: 40px;">
+                <h2 class="fw-bold">Financial Transparency</h2>
+                <p class="lead">How your donations are utilized to maximize impact</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body p-5">
+                            <h4 class="fw-bold text-center mb-4">Fund Utilization (FY 2024)</h4>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <canvas id="fundsChart" height="250"></canvas>
+                                </div>
+                                <div class="col-md-6">
+                                    <canvas id="revenueChart" height="250"></canvas>
+                                </div>
+                            </div>
+                            
+                            <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold">Revenue Sources</h6>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-circle text-primary me-2"></i>Individual Donations: 45%</li>
+                                        <li><i class="fas fa-circle text-success me-2"></i>Corporate CSR: 35%</li>
+                                        <li><i class="fas fa-circle text-info me-2"></i>Government Grants: 15%</li>
+                                        <li><i class="fas fa-circle text-warning me-2"></i>International Funding: 5%</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="fw-bold">Expense Breakdown</h6>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-circle text-danger me-2"></i>Program Activities: 87%</li>
+                                        <li><i class="fas fa-circle text-secondary me-2"></i>Administrative: 8%</li>
+                                        <li><i class="fas fa-circle text-dark me-2"></i>Fundraising: 5%</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Additional Financial Charts -->
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h4 class="fw-bold text-center mb-3">Financial Trends & Analysis</h4>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div style="height: 200px; position: relative;">
+                                        <canvas id="expenseTrendChart"></canvas>
+                                    </div>
+                                    <p class="text-center mt-2 small text-muted">Expense Trends Over 3 Years</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <div style="height: 200px; position: relative;">
+                                        <canvas id="efficiencyChart"></canvas>
+                                    </div>
+                                    <p class="text-center mt-2 small text-muted">Program Efficiency Metrics</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications and Awards -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5 " style="margin-top: 40px;">
+                <h2 class="fw-bold">Certifications & Recognition</h2>
+                <p class="lead">Our commitment to quality and transparency has been recognized globally</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-certificate fa-3x text-warning mb-3"></i>
+                            <h6 class="fw-bold">ISO 22000:2018</h6>
+                            <p class="text-muted small">Food Safety Management System certification for 47 kitchens</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-award fa-3x text-primary mb-3"></i>
+                            <h6 class="fw-bold">GuideStar India Seal</h6>
+                            <p class="text-muted small">Platinum Seal of Transparency for financial accountability</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-globe fa-3x text-success mb-3"></i>
+                            <h6 class="fw-bold">UN Recognition</h6>
+                            <p class="text-muted small">Acknowledged at UN Headquarters for 4 Billion meals milestone</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <div class="card-body p-4">
+                            <i class="fas fa-shield-alt fa-3x text-info mb-3"></i>
+                            <h6 class="fw-bold">FCRA Compliance</h6>
+                            <p class="text-muted small">Full compliance with Foreign Contribution Regulation Act</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research and Studies -->
+    <!-- <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Research & Studies</h2>
+                <p class="lead">Independent research validating our impact and effectiveness</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-primary">Nutrition Impact Study</h5>
+                            <p class="text-muted small mb-2">Conducted by: Indian Institute of Science | 2024</p>
+                            <p>Comprehensive study showing significant improvement in nutritional status and cognitive development among children receiving our meals.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>15% improvement in BMI scores</li>
+                                <li><i class="fas fa-check text-success me-2"></i>23% increase in cognitive test scores</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Reduced anemia by 34%</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary btn-sm" onclick="downloadStudy('nutrition-2024')">
+                                <i class="fas fa-download me-1"></i>Download Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-primary">Educational Outcome Analysis</h5>
+                            <p class="text-muted small mb-2">Conducted by: National Council of Educational Research | 2023</p>
+                            <p>Analysis of learning outcomes and school attendance patterns in schools served by our program versus control groups.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>97% improvement in attendance</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Higher test scores in math and reading</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Reduced dropout rates by 45%</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary btn-sm" onclick="downloadStudy('education-2023')">
+                                <i class="fas fa-download me-1"></i>Download Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-primary">Economic Impact Assessment</h5>
+                            <p class="text-muted small mb-2">Conducted by: Indian Statistical Institute | 2023</p>
+                            <p>Assessment of economic benefits to families and communities through our meal programs and local employment generation.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>₹850 monthly savings per family</li>
+                                <li><i class="fas fa-check text-success me-2"></i>156,000 jobs created</li>
+                                <li><i class="fas fa-check text-success me-2"></i>₹12.5 billion economic impact</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary btn-sm" onclick="downloadStudy('economic-2023')">
+                                <i class="fas fa-download me-1"></i>Download Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-primary">Gender Impact Study</h5>
+                            <p class="text-muted small mb-2">Conducted by: Tata Institute of Social Sciences | 2022</p>
+                            <p>Analysis of how our programs specifically impact girl child education and gender equality in rural communities.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>76% increase in girl enrollment</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Reduced child marriage by 28%</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Higher secondary education completion</li>
+                            </ul>
+                            <a href="#" class="btn btn-outline-primary btn-sm" onclick="downloadStudy('gender-2022')">
+                                <i class="fas fa-download me-1"></i>Download Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Call to Action -->
+    <!-- <section class="section-padding bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Be Part of Our Impact Story</h2>
+            <p class="lead mb-4">Your support helps us create measurable, lasting change in children's lives across India</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <a href="how-to-help.html" class="btn btn-light btn-lg me-3 mb-2">Support Our Mission</a>
+                    <a href="get-involved.html" class="btn btn-outline-light btn-lg mb-2">Get Involved</a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <script src="js/footer.js"></script>
+
+
+    
+    <script>
+        // Initialize charts and animations when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeCharts();
+            setupDownloadHandlers();
+        });
+        
+        function initializeCharts() {
+            // Fund Utilization Chart
+            const fundsChart = document.getElementById('fundsChart');
+            if (fundsChart) {
+                const fundsCtx = fundsChart.getContext('2d');
+                new Chart(fundsCtx, {
+                    type: 'pie',
+                    data: {
+                        labels: ['Program Activities (87%)', 'Administrative (8%)', 'Fundraising (5%)'],
+                        datasets: [{
+                            data: [87, 8, 5],
+                            backgroundColor: ['#27AE60', '#E74C3C', '#F39C12']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false
+                    }
+                });
+            }
+            
+            // Revenue Sources Chart
+            const revenueChart = document.getElementById('revenueChart');
+            if (revenueChart) {
+                const revenueCtx = revenueChart.getContext('2d');
+                new Chart(revenueCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Individual Donations (45%)', 'Corporate CSR (35%)', 'Government Grants (15%)', 'International Funding (5%)'],
+                        datasets: [{
+                            data: [45, 35, 15, 5],
+                            backgroundColor: ['#007bff', '#28a745', '#17a2b8', '#ffc107']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false
+                    }
+                });
+            }
+            
+            // Expense Trend Chart
+            const expenseTrendChart = document.getElementById('expenseTrendChart');
+            if (expenseTrendChart) {
+                const expenseTrendCtx = expenseTrendChart.getContext('2d');
+                new Chart(expenseTrendCtx, {
+                    type: 'line',
+                    data: {
+                        labels: ['2022', '2023', '2024'],
+                        datasets: [{
+                            label: 'Program Expenses (Crores)',
+                            data: [450, 520, 580],
+                            borderColor: '#007bff',
+                            backgroundColor: 'rgba(0, 123, 255, 0.1)',
+                            tension: 0.4,
+                            fill: true
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: false }
+                        },
+                        scales: {
+                            y: { beginAtZero: true }
+                        }
+                    }
+                });
+            }
+            
+            // Efficiency Chart
+            const efficiencyChart = document.getElementById('efficiencyChart');
+            if (efficiencyChart) {
+                const efficiencyCtx = efficiencyChart.getContext('2d');
+                new Chart(efficiencyCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Cost per Meal', 'Admin Efficiency', 'Program Reach'],
+                        datasets: [{
+                            label: 'Efficiency Metrics',
+                            data: [12.5, 92, 87],
+                            backgroundColor: ['#28a745', '#17a2b8', '#ffc107']
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: { display: false }
+                        },
+                        scales: {
+                            y: { beginAtZero: true }
+                        }
+                    }
+                });
+            }
+        }
+        
+        function setupDownloadHandlers() {
+            window.downloadReport = function(year) {
+                // Simulate report download
+                if (window.SankatSaathi && window.SankatSaathi.showAlert) {
+                    window.SankatSaathi.showAlert(`Annual Report ${year} download initiated. The PDF will be available shortly.`, 'success');
+                } else {
+                    alert(`Annual Report ${year} download initiated.`);
+                }
+            };
+            
+            window.downloadStudy = function(study) {
+                // Simulate study download
+                if (window.SankatSaathi && window.SankatSaathi.showAlert) {
+                    window.SankatSaathi.showAlert(`Research study download initiated. The document will be available shortly.`, 'success');
+                } else {
+                    alert('Research study download initiated.');
+                }
+            };
+        }
+    </script>
+</body>
+</html>

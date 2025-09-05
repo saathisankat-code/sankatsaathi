@@ -1,0 +1,33 @@
+1 - Create the database :
+
+CREATE DATABASE IF NOT EXISTS ngo_blog;
+USE ngo_blog;
+
+2 - Create the admins table :
+
+- Directly add the admin username and password in the sql and use it in the admin login page  
+
+CREATE TABLE admins (
+  id INT(11) NOT NULL AUTO_INCREMENT,
+  username VARCHAR(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  password VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  full_name VARCHAR(150) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (id)
+);
+
+3 - Create the blogs table :
+
+CREATE TABLE blogs (
+  id INT(11) NOT NULL AUTO_INCREMENT,
+  title VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  category VARCHAR(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL,
+  author VARCHAR(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  image_url TEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL,
+  content LONGTEXT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  publishDate DATETIME DEFAULT CURRENT_TIMESTAMP,
+  heading VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  PRIMARY KEY (id)
+);
+
+

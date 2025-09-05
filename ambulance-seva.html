@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ambulance Seva - Sankat Saathi Seva Foundation</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+    <style>
+  .hero-overlay {
+    height: 100vh; /* full viewport height */
+
+    background-size: cover;
+    display: flex;
+    /* align-items: center;     */
+    justify-content: center;  /* horizontal centering */
+    text-align: center;
+    color: #fff; /* white text */
+    font-family: 'Poppins', sans-serif; /* attractive, clean font */
+    padding-top: 100px; /* same as above */
+  }
+  .hero-overlay h1 {
+    font-weight: 900; /* extra bold */
+    font-size: 4rem;  /* larger */
+  }
+  .hero-overlay p.lead {
+    font-weight: 600;
+    font-size: 20px;
+
+    max-width: 600px;
+    margin: 0 auto;
+  }
+</style>
+
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="sankatsaathi.png" alt="Sankat Saathi" class="me-2" style="width:50px; height:auto;">
+        <span class="fw-bold text-sankat" style="color: #e62d26; margin-top: 5px; display: inline-block;">Sankat Saathi</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-5 me-auto">
+ <li class="nav-item ">
+                            <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="get-involved.html">Get Involved</a>
+                    </li>
+                 
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="how-tohelp.html">How To Help</a>
+                    </li> -->
+                
+                       <li class="nav-item">
+                        <a class="nav-link1 active" href="impact-reports.html">Impact Reports</a>
+                        <ul class="dropdown">
+                            <li><a href="ambulance-seva.html">Ambulance Seva</a></li>
+                            <li><a href="food-distribution.html">Food Distribution</a></li>
+                            <li><a href="child-education.html">Child Education</a></li>
+                        </ul>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="news-stories.php">News & Stories</a>
+                    </li>
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="blogs.php">Blogs</a>
+
+                    </li>
+        </ul>
+
+        <div class="d-flex">
+          <a href="donate.html" class="btn me-2" style="background-color: #e62d26; color:white;">Donate Now</a>
+          <a href="admin.html" class="btn admin-btn">Admin</a>
+          <style>
+            .admin-btn {border: 1px solid black;color: black;transition: all 0.3s ease;}
+            .admin-btn:hover {background-color: rgb(85, 84, 84);color: white;}
+          </style>
+          <script>
+            // Check admin session status for navbar
+            fetch("php/check_admin.php")
+                .then(res => res.json())
+                .then(data => {
+                    const adminBtn = document.querySelector('.admin-btn');
+                    
+                    if (adminBtn && data.logged_in) {
+                        // User is logged in - show "A" icon
+                        adminBtn.innerHTML = '<i class="fas fa-user-shield"></i>';
+                        adminBtn.title = 'Admin Dashboard (Logged In)';
+                        adminBtn.style.backgroundColor = '#e62d26';
+                        adminBtn.style.color = 'white';
+                        adminBtn.style.border = 'none';
+                    } else if (adminBtn) {
+                        // User is not logged in - show "Admin" text
+                        adminBtn.innerHTML = 'Admin';
+                        adminBtn.title = 'Admin Login';
+                        adminBtn.style.backgroundColor = '';
+                        adminBtn.style.color = 'black';
+                        adminBtn.style.border = '1px solid black';
+                    }
+                })
+                .catch(err => {
+                    console.error('Admin session check failed', err);
+                });
+          </script>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+        <!-- Hero Section -->
+<section class="hero-section" style="
+
+    height: 50vh;
+
+    background-image: url('banner.jpg');
+    background-size: cover;
+    background-position: center;">
+<div class="hero-overlay">
+  <div class="container">
+    <div class="row justify-content-center">
+
+      <div class="col-lg-8 mt-3">
+        <h2>Ambulance Seva</h2>
+
+        <p class="lead">Providing emergency medical transportation to underserved communities across India, saving lives and ensuring timely healthcare access.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+  <!-- Program Details -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5" style="margin-top: 80px;">
+        <h2 class="fw-bold">About Ambulance Seva</h2>
+        <p class="lead">Free ambulance services for emergency care in rural and urban areas</p>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="fw-bold text-danger">Our Goal</h5>
+              <p>To reduce mortality rates by providing immediate medical transportation to those in need, regardless of economic background.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h5 class="fw-bold text-danger">Our Approach</h5>
+              <p>Deploying 24/7 ambulance services with trained paramedics and advanced life support equipment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Stats -->
+  <section class="impact-stats py-5 bg-light">
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h3 class="fw-bold text-danger">50+</h3>
+          <p>Ambulances Operated</p>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h3 class="fw-bold text-danger">10,000+</h3>
+          <p>Lives Saved</p>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h3 class="fw-bold text-danger">25,000+</h3>
+          <p>Emergency Responses</p>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h3 class="fw-bold text-danger">15</h3>
+          <p>Districts Covered</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    <script src="js/footer.js"></script>
+
+</body>
+</html>

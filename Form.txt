@@ -1,0 +1,7 @@
+How to get no-reply@sankatsaathi.org in GoDaddy
+Login to your GoDaddy account → go to My Products → Workspace Email / Email & Office (where your domain email is managed).
+Create a new email account (if not already existing):
+Email: no-reply@sankatsaathi.org
+Password: anything secure
+This email exists on your domain and can be used in PHP From: safely.
+Tip: If you already have help@sankatsaathi.org for receiving, you can also use it as From: — just make sure $to is different from From if you want to avoid conflicts. Usually it’s better to create no-reply@ for sending.

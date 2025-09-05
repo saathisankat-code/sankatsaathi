@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /php/
+Allow: /
+
+Sitemap: https://sankatsaathi.org/sitemap.xml
